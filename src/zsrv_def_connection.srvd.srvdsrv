@@ -1,0 +1,5 @@
+@EndUserText.label: 'Connection of service definition'
+define service Zsrv_def_connection {
+  expose zbv_Connnection;
+  expose zbv_flight;
+}
